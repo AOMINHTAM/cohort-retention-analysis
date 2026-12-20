@@ -39,6 +39,9 @@ A behavioral analytics case study using time-based cohort modeling to evaluate c
 
 ## 📈 3. Key Findings & Insights
 
+![B2B and B2C Cohort Retention Heatmap Analysis across 17,415 buyers](images/cohort_retention.png)
+
+
 ### 1. The Month-1 Churn Cliff
 * **Acquisition vs. Repeat Purchase:** Q1 generated strong acquisition volume, yet Month-1 repeat purchase rates drop sharply to a **1% – 3%** baseline across 2022 cohorts—highlighting an early post-purchase retention gap worth testing via lifecycle onboarding (clickstream engagement itself is not directly measured in order logs).
 
